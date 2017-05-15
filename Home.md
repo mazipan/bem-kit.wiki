@@ -8,7 +8,7 @@
 [![downloads](https://img.shields.io/npm/dt/bem-kit.svg?maxAge=3600)](https://www.npmjs.com/package/bem-kit) 
 
 ### CSS UI Kit using BEM in class naming standard.
-![BEM-KIT CSS](https://raw.githubusercontent.com/mazipan/bem-kit/master/demo/images/brand-blue.png)
+[![BEM-KIT CSS](https://raw.githubusercontent.com/mazipan/bem-kit/master/demo/images/brand-blue.png)](https://mazipan.github.io/bem-kit/)
 
 ## Why BEM-Kit ?
 - Using beautiful classname with BEM standard.
@@ -17,3 +17,15 @@
 - You can customize your own classname with rules we provided.
 - You can partialy import from our available component.
 - Full SASS modular code. 
+
+## Downloads
+https://github.com/mazipan/bem-kit/wiki/Downloads
+
+## How to use
+https://github.com/mazipan/bem-kit/wiki/How-to-use
+
+## Supported Components
+https://github.com/mazipan/bem-kit/wiki/Supported-Components
+
+## Cheatsheets
+https://github.com/mazipan/bem-kit/wiki/Cheatsheets
