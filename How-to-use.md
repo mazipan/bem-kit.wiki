@@ -51,3 +51,11 @@ with this import you can do all our `rules` style in your SASS, like :
 }
 ```
 
+## Add Javascript functionality
+If you using tabs, popover or modal you will need our javascript, so please include in your HTML
+```html
+<script type="text/javascript" src="{URL_PATH}/js/jquery.min.js"></script>
+<script type="text/javascript" src="https://mazipan.github.io/bem-kit/dist/bem-kit.js"></script>
+```
+Currently we still need depedency `jQuery`, in the future we want remove jQuery depedency
+
