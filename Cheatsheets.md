@@ -6,7 +6,7 @@
   1. [Grids](#grids)
       - [12 Column](#12-column)
       - [Offset](#grid-offset)
-      - [Offset](#flexbox)
+      - [Flexbox](#flexbox)
   1. [Buttons](#buttons)
       - [Basic Button](#basic-button)
       - [Button Using Link](#button-using-link)
