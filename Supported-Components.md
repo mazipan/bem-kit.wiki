@@ -15,3 +15,5 @@ Now BEM-Kit support this below components :
 - table (support sort arrow view)
 - tabs (horizontal and vertical)
 - textfield (basic for input text and textarea)
+
+You can see how to use that components in [cheatsheet](https://github.com/mazipan/bem-kit/wiki/Cheatsheets).
