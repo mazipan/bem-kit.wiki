@@ -44,9 +44,94 @@ You can use flex to split your grid into same width
 </div>
 ```
 
+See demo and preview of our `grids` [here](https://mazipan.github.io/bem-kit/demo/#grids)
+
 ## Buttons
+We have buttons with colors : `green, red, blue, orange, gray, white`.
+
+We also have many type of buttons that you can mix and match, here the list : 
+
+### Basic Button
+```html
+<button class="button button--green">button button--green</button>
+<button class="button button--red">button button--red</button>
+<button class="button button--blue">button button--blue</button>
+<button class="button button--orange">button button--orange</button>
+<button class="button button--gray">button button--gray</button>
+```
+
+### Button Using Link
+```html
+<a href="javascript:void(0)" class="button button--green">button button--green</a>
+<a href="javascript:void(0)" class="button button--red">button button--red</a>
+<a href="javascript:void(0)" class="button button--blue">button button--blue</a>
+<a href="javascript:void(0)" class="button button--orange">button button--orange</a>
+<a href="javascript:void(0)" class="button button--gray">button button--gray</a>
+```
+
+### Button Outline
+```html
+<button class="button button-outline--green">button button-outline--green</button>
+<button class="button button-outline--red">button button-outline--red</button>
+<button class="button button-outline--blue">button button-outline--blue</button>
+<button class="button button-outline--orange">button button-outline--orange</button>
+<button class="button button-outline--gray">button button-outline--gray</button>
+```
+
+### Button with Border Radius
+```html
+<button class="button button--radius button--green">button button--radius button--green</button>
+<button class="button button--radius button--red">button button--radius button--red</button>
+<button class="button button--radius button--blue">button button--radius button--blue</button>
+<button class="button button--radius button--orange">button button--radius button--orange</button>
+<button class="button button--radius button--gray">button button--radius button--gray</button>
+```
+
+### Button Dropdown
+```html
+<button class="button button--dropdown button--gray">
+  <i class="fa fa-cog"></i> 
+
+  <ul class="button__menu" role="menu">
+    <li><a href="#">25</a></li>
+    <li><a href="#">50</a></li>
+    <li><a href="#">100</a></li>
+  </ul>
+</button>
+```
+
+See demo and preview of our `buttons` [here](https://mazipan.github.io/bem-kit/demo/#buttons)
 
 ## Labels
+Same with `buttons` we have with these colors for labels : `green, red, blue, orange, gray, white`.
+
+Here example how to use our `labels` components : 
+
+### Label Flat
+```html
+<span class="label label--green">label--green</span>
+<span class="label label--green">99</span>
+```
+
+### Label Flat With Border Radius
+```html
+<span class="label label--green label--radius">label--green</span>
+<span class="label label--green label--radius">99</span>
+```
+
+### Label Outline
+```html
+<span class="label label-outline--green">label--green</span>
+<span class="label label-outline--green">99</span>
+```
+
+### Label Outline With Border Radius
+```html
+<span class="label label-outline--green label--radius">label--green</span>
+<span class="label label-outline--green label--radius">99</span>
+```
+
+See demo and preview of our `labels` [here](https://mazipan.github.io/bem-kit/demo/#labels)
 
 ## Form
 
